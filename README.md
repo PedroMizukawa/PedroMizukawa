@@ -52,13 +52,6 @@
 
 ---
 
-###  Featured Projects
-
-- 🤖 **Interactive Robotics** — computer vision, emotion recognition and human-robot interaction
-- ⚙️ **Automation** — electronics, control systems and microcontrollers
-
----
-
 ### Play a quick game with me! 🎮
 
 
